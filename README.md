@@ -16,9 +16,9 @@ markdown
 <br><br>
 [💬 **Telegram Community**](https://t.me/GGDC_Official)
 <br><br>
-[🐦 **Follow us on X (Twitter)**](https://x.com/myfa580325)
+[🐦 **Follow us on X (Twitter)**](https://x.com/GGDC_Official)
 <br><br>
-[🦄 **Fjord Sale (Jan 4, 2027)**](https://app.fjordfoundry.com) *(暂时用Fjord主页代替，等你的销售页生成了再换)*
+[🦄 **Fjord Sale (Jan 4, 2027)**](https://app.fjordfoundry.com) 
 
 ---
 
