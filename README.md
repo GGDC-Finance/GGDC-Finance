@@ -1,16 +1,34 @@
-## Hi there 👋
+markdown
+<div align="center">
 
-<!--
-**zlyngg/zlyngg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# GGDC
 
-Here are some ideas to get you started:
+**The Value Carrier of Ecological Credit**  
+*Driven by Climate Perpetual Debt, Anchored to Ecological Assets.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Official Links
+
+[🌍 **Official Website**](https://ucsf.gold)
+<br><br>
+[📖 **Climate Finance White Paper**](https://cdn.jsdelivr.net/gh/zlyngg/zlyngg-whitepaper@main/Climate%20Finance%20White%20Paper%20V100.pdf)
+<br><br>
+[💬 **Telegram Community**](https://t.me/GGDC_Official)
+<br><br>
+[🐦 **Follow us on X (Twitter)**](https://x.com/myfa580325)
+<br><br>
+[🦄 **Fjord Sale (Jan 4, 2027)**](https://app.fjordfoundry.com) *(暂时用Fjord主页代替，等你的销售页生成了再换)*
+
+---
+
+### 🏛️ The Four-Power Separation
+*   **Global Climate Crypto Action Committee:** Rule-making Power
+*   **United Carbon Reserve Bank:** Executive Power
+*   **United Carbon Sink Fund:** Audit Power
+*   **GGDC Alliance:** Supervisory & Arbitration Power
+
+---
+*"Unlocking tens of trillions of dollars in real-world use cases. Providing the scarcest asset in crypto: meaning."*
+
+</div>
