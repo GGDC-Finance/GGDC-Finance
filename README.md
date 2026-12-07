@@ -14,11 +14,13 @@ markdown
 <br><br>
 [📖 **Climate Finance White Paper**](https://cdn.jsdelivr.net/gh/zlyngg/zlyngg-whitepaper@main/Climate%20Finance%20White%20Paper%20V100.pdf)
 <br><br>
+[📖 **Introduction to The Monetary Desert Theory**](https://github.com/GGDC-Finance/zlyngg-whitepaper/blob/main/Introduction%20to%20The%20Monetary%20Desert%20Theory.pdf)
+<br><br>
 [💬 **Telegram Community**](https://t.me/GGDC_Official)
 <br><br>
 [🐦 **Follow us on X (Twitter)**](https://x.com/GGDC_Official)
 <br><br>
-[🦄 **Fjord Sale (Jan 4, 2027)**](https://app.fjordfoundry.com) 
+[🦄 **Fjord GGDC Sale (Jan 4, 2027)**](https://app.fjordfoundry.com) 
 
 ---
 
