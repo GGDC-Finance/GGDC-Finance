@@ -22,7 +22,7 @@ markdown
 <br><br>
 [🐦 **Follow us on X (Twitter)**](https://x.com/GGDC_Official)
 <br><br>
-[💬 **Telegram Community**](https://t.me/GGDCOfficial)
+[💬 **Telegram Community**](https://t.me/GGDC_official)
 <br><br>
 [🦄 **Fjord GGDC Sale (Jan 4, 2027)**](https://app.fjordfoundry.com/token-sales/0xc60B3EA5539f91d006c2d68c1d391a9BBe5168eD) 
 
